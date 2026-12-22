@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NovaFX Player</string>
+    <string name="folders_title">Папки с видео</string>
+    <string name="open_file">Открыть файл</string>
+    <string name="refresh">Обновить</string>
+    <string name="grant_permission">Разрешить доступ к видео</string>
+    <string name="permission_hint">Нужен доступ к видеофайлам для списка папок. Можно также открыть любой файл кнопкой «Открыть файл».</string>
+    <string name="empty_videos">Видео не найдены. Нажмите «Открыть файл», чтобы выбрать вручную.</string>
+    <string name="upscale_title">Улучшение видео и апскейлинг</string>
+    <string name="upscale_sharpness">Резкость / детализация</string>
+    <string name="upscale_ss_scale">Суперсэмплинг (SSAA FBO)</string>
+    <string name="upscale_split">Сравнение До / После (A/B)</string>
+    <string name="upscale_hud">Показывать FPS и разрешение</string>
+    <string name="done">Готово</string>
+    <string name="cancel">Отмена</string>
+    <string name="audio_tracks">Аудиодорожка</string>
+    <string name="subtitles">Субтитры</string>
+    <string name="load_ext_subtitles">Загрузить файл субтитров (.srt / .vtt / .ass)</string>
+    <string name="disable_subtitles">Отключить субтитры</string>
+    <string name="playback_speed">Скорость воспроизведения</string>
+    <string name="no_tracks">Дополнительных дорожек не найдено</string>
+    <string name="locked_msg">Экран заблокирован</string>
+    <string name="unlocked_msg">Управление разблокировано</string>
+    <string name="video_open_error">Не удалось открыть видео</string>
+    <string name="back">Назад</string>
+    <string name="split_label_before">ДО (Bilinear)</string>
+    <string name="split_label_after">ПОСЛЕ</string>
+    <string name="ic_desc">Иконка</string>
+</resources>

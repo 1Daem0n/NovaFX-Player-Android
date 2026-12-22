@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0B0D10</color>
+    <color name="surface_card">#151921</color>
+    <color name="surface_elevated">#1E2430</color>
+    <color name="hud_bg">#CC0B0E14</color>
+    <color name="hud_pill">#DD171C26</color>
+    <color name="stroke_subtle">#2A3140</color>
+    <color name="accent_amber">#FF8C1A</color>
+    <color name="accent_amber_soft">#33FF8C1A</color>
+    <color name="accent_cyan">#38BDF8</color>
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
