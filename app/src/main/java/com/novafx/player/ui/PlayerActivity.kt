@@ -485,8 +485,7 @@ class PlayerActivity : AppCompatActivity() {
                                 val deltaMs = ((dx / w) * 90_000f).toLong()
                                 targetSeekMs = (startSeekMs + deltaMs).coerceIn(0L, dur)
                                 val sign = if (deltaMs >= 0) "+" else "−"
-                                showOsd("${VideoScanner.formatDuration(targetSeekMs)}
-($sign${abs(deltaMs) / 1000L}с)")
+                                showOsd("${VideoScanner.formatDuration(targetSeekMs)}\n($sign${abs(deltaMs) / 1000L}с)")
                             }
                         }
                         else -> Unit
@@ -527,8 +526,7 @@ class PlayerActivity : AppCompatActivity() {
         UpscaleMode.entries.forEach { mode ->
             val rb = RadioButton(this).apply {
                 id = View.generateViewId()
-                text = "${mode.title}
-${mode.description}"
+text = "${mode.title}\n${mode.description}"
                 setTextColor(white)
                 buttonTintList = ColorStateList.valueOf(amber)
                 textSize = 13f
